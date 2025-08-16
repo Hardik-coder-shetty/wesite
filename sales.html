@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sales</title>
+  <link rel="stylesheet" href="style.css"/>
+ <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Lato&display=swap" rel="stylesheet">
+</head>
+<body>
+      <header>
+    <div class="logo">Fashion with Fusion</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="new-arrivals.html">New Arrivals</a></li>
+        <li><a href="collection.html">Collections</a></li>
+        <li><a href="sales.html">Sale</a></li>
+        <li><a href="contacts.html">Contact</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<section class="sales">
+    <div class="sales-header">
+  <h2>On Sale Now</h2>
+  <p class="section-description">Limited-time offers on our bestsellers.</p>
+</div>
+
+  <div class="sales-grid">
+    <div class="sale-card">
+      <div class="sale-badge">Sale</div>
+      <img src="pink.webp" alt="Pink Satin Dress">
+      <h3>Pink Satin Dress</h3>
+      <div class="price">
+        <span class="original-price">₹12,999</span>
+        <span class="sale-price">₹6,999</span>
+        <button onclick="addToCart('Pink Satin Dress', 6999,  'pink.webp')">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="sale-card">
+      <div class="sale-badge">Sale</div>
+      <img src="camel.jpg" alt="Camel Wool Coat">
+      <h3>Camel Wool Coat</h3>
+      <div class="price">
+        <span class="original-price">₹15,499</span>
+        <span class="sale-price">₹8,699</span>
+        <button onclick="addToCart('Camel Wool Coat', 8699,  'camel.jpg')">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="sale-card">
+      <div class="sale-badge">Sale</div>
+      <img src="floral.jpg" alt="Floral Wrap Skirt">
+      <h3>Floral Wrap Skirt</h3>
+      <div class="price">
+        <span class="original-price">₹17,999</span>
+        <span class="sale-price">₹9,899</span>
+        <button onclick="addToCart('Floral Wrap Skirt', 9899,  'floral.jpg')">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <footer>
+    <p>&copy; 2025 FashionWithFusion. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+
+</body>
+</html>

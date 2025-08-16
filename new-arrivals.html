@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>New Arrivals</title>
+  <link rel="stylesheet" href="style.css"/>
+ <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Lato&display=swap" rel="stylesheet">
+</head>
+<body>
+      <header>
+    <div class="logo">Fashion with Fusion</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="new-arrivals.html">New Arrivals</a></li>
+        <li><a href="collection.html">Collections</a></li>
+        <li><a href="sales.html">Sale</a></li>
+        <li><a href="contacts.html">Contact</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<section class="new-arrivals">
+    <div class="new-arrivals-header">
+  <h2>New Arrivals</h2>
+  <p class="section-description">Fresh styles just dropped. Be the first to own them.</p>
+  </div>
+
+  <div class="arrival-grid">
+    <div class="arrival-card">
+      <img src="maxi.webp" alt="Floral Maxi Dress">
+      <h3>Floral Maxi Dress</h3>
+      <p>₹15,999</p>
+      <button onclick="addToCart('Floral Maxi Dress', 15999,  'maxi.webp')">Add to Cart</button>
+    </div>
+    
+    <div class="arrival-card">
+      <img src="coat.webp" alt="Beige Trench Coat">
+      <h3>Beige Trench Coat</h3>
+      <p>₹16,899</p>
+      <button onclick="addToCart('Beige Trench Coat', 16899,  'coat.webp')">Add to Cart</button>
+    </div>
+    
+    <div class="arrival-card">
+      <img src="pastel.webp" alt="Pastel Blouse">
+      <h3>Pastel Blouse</h3>
+      <p>₹18,599</p>
+      <button onclick="addToCart('Pastel Blouse', 18599,  'pastel.webp')">Add to Cart</button>
+    </div>
+
+    <div class="arrival-card">
+      <img src="skirt.webp" alt="Silk Skirt">
+      <h3>Silk Skirt</h3>
+      <p>₹10,999</p>
+      <button onclick="addToCart('Silk Skirt', 10999,  'skirt.webp')">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+  <footer>
+    <p>&copy; 2025 FashionWithFusion. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+
+</body>
+</html>

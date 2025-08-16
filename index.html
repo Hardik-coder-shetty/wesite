@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fashion with Fusion</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="style.css"/>
+ <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Lato&display=swap" rel="stylesheet">
+</head>
+<body>
+      <header>
+    <div class="logo">Fashion with Fusion</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="new-arrivals.html">New Arrivals</a></li>
+        <li><a href="collection.html">Collections</a></li>
+        <li><a href="sales.html">Sale</a></li>
+        <li><a href="contacts.html">Contact</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Elegance in Every Thread</h1>
+      <p>Discover our latest curated fashion picks for every woman.</p>
+      <a href="#" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <section class="products">
+    <h2>Featured Styles</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="gown.jpeg" alt="Dress 1">
+        <h3>Blush Silk Gown</h3>
+        <p>₹16,789</p>
+        <button onclick="addToCart('Blush Silk Gown', 16789,  'gown.jpeg')">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="ivory.webp" alt="Dress 2">
+        <h3>Ivory Wrap Dress</h3>
+        <p>₹11,399</p>
+        <button onclick="addToCart('Ivory Wrap Dress', 11399,  'ivory.webp')">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="midi.avif" alt="Dress 3">
+        <h3>Charcoal Midi Dress</h3>
+        <p>₹18,499</p>
+        <button onclick="addToCart('Charcoal Midi Dress', 18499,  'midi.avif')">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 FashionWithFusion. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+
+</body>
+</html>
